@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "SuperMarket Scanner LK",
+    "slug": "supermarket-scanner-lk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.supermarketscannerlk",
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to identify supermarket products."
+      }
+    },
+    "android": {
+      "package": "com.supermarketscannerlk",
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow SuperMarket Scanner LK to access your camera to identify products."
+        }
+      ],
+      "expo-asset"
+    ],
+    "newArchEnabled": true
+  }
+}

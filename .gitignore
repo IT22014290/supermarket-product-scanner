@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+yarn.lock
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# React Native
+android/app/build/
+android/.gradle/
+android/local.properties
+android/gradle/wrapper/gradle-wrapper.jar
+ios/Pods/
+ios/Podfile.lock
+
+# Build outputs
+build/
+dist/
+*.apk
+*.ipa
+*.app
+
+# Miscellaneous
+*.log
+.gradle/
+.fastlane/
+.watchmanconfig
